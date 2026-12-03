@@ -749,5 +749,14 @@
         "source" : "https://github.com/technobot-v1/Race_track",
         "ota_bin" : false,
         "version" : "1.0.0"
+    },
+    {
+        "id" : "83",
+        "name" : "Papier",
+        "author" : "Norulab",
+        "screenshot" : "https://raw.githubusercontent.com/Norulab/watchy-papier/main/qa/papier.bmp",
+        "source" : "https://github.com/Norulab/watchy-papier",
+        "ota_bin" : false,
+        "version" : "1.0.0"
     }
 ]
