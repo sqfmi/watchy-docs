@@ -755,8 +755,9 @@
         "name" : "Papier",
         "author" : "Norulab",
         "screenshot" : "https://raw.githubusercontent.com/Norulab/watchy-papier/main/qa/papier.bmp",
-        "source" : "https://github.com/Norulab/watchy-papier",
+        "source" : "https://github.com/Norulab/watchy-papier/releases/tag/v1.0.1-watchy-v3-offline",
+        "firmware" : "/firmware/Papier-V3-Offline-1.0.1.bin",
         "ota_bin" : false,
-        "version" : "1.0.0"
+        "version" : "1.0.1"
     }
 ]
