@@ -759,5 +759,14 @@
         "firmware" : "/firmware/Papier-V3-Offline-1.0.1.bin",
         "ota_bin" : false,
         "version" : "1.0.1"
+    },
+    {
+        "id" : "84",
+        "name" : "Multicadrans",
+        "author" : "lexibook",
+        "screenshot" : "https://raw.githubusercontent.com/lexibook/Multicadrans/main/images/multicadrans.gif",
+        "source" : "https://github.com/lexibook/Multicadrans",
+        "ota_bin" : false,
+        "version" : "1.0.0"
     }
 ]
