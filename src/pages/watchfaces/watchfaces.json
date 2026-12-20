@@ -768,5 +768,14 @@
         "source" : "https://github.com/lexibook/Multicadrans",
         "ota_bin" : false,
         "version" : "1.0.0"
+    },
+    {
+        "id" : "85",
+        "name" : "Atelier",
+        "author" : "Norulab",
+        "screenshot" : "https://github.com/Norulab/watchy-collection/releases/download/v1.0.0/selector.gif",
+        "source" : "https://github.com/Norulab/watchy-collection",
+        "ota_bin" : false,
+        "version" : "1.0.0"
     }
 ]
